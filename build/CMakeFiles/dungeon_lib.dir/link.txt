@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdungeon_lib.a CMakeFiles/dungeon_lib.dir/src/NPC.cpp.o CMakeFiles/dungeon_lib.dir/src/Orc.cpp.o CMakeFiles/dungeon_lib.dir/src/Knight.cpp.o CMakeFiles/dungeon_lib.dir/src/Bear.cpp.o CMakeFiles/dungeon_lib.dir/src/NPCFactory.cpp.o CMakeFiles/dungeon_lib.dir/src/BattleVisitor.cpp.o CMakeFiles/dungeon_lib.dir/src/Observer.cpp.o CMakeFiles/dungeon_lib.dir/src/SimpleRenderer.cpp.o CMakeFiles/dungeon_lib.dir/src/Game.cpp.o
+/usr/bin/ranlib libdungeon_lib.a

@@ -1,0 +1,6 @@
+5
+Orc Grosh 100 100 1
+Knight Sir_Galahad 150 150 1
+Bear Baloo 200 200 1
+Orc Ugluk 120 110 1
+Bear Yogi 180 190 1

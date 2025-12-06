@@ -1,0 +1,11 @@
+10
+Orc Grosh 50 50 1
+Knight Arthur 100 100 1
+Bear Baloo 250 250 1
+Orc Ugluk 200 300 1
+Knight Lancelot 400 400 0
+Bear Yogi 450 450 1
+Orc Azog 10 250 1
+Knight Galahad 490 250 1
+Bear Winnie 250 10 1
+Orc Bolg 250 490 1

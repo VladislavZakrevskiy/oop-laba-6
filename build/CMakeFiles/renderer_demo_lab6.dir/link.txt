@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Werror -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/renderer_demo_lab6.dir/src/renderer_demo.cpp.o -o renderer_demo_lab6  libdungeon_lib.a
